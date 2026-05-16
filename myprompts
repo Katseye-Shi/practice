@@ -1,0 +1,11 @@
+User: write me a python script which asks for my name age and brith place, and prints it out back again
+Assistant: Added a simple interactive Python script to secondpracticefile.py that asks for name, age, and birth place and prints them back.
+
+User: repeat the three inputs five times and the data collected needs to be stored in a list creating five lists one for each person print the five lists out
+Assistant: Updated secondpracticefile.py to collect input for five people, store each person's answers as a list, and print all five lists at the end.
+
+User: save the promts in a file called myprompts
+Assistant: Created myprompts with the three prompt questions stored inside.
+
+User: save the entire history that I asked ai and the results in my myprompts file
+Assistant: Saved the full conversation history into myprompts.

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Ava",
+    "age": "8",
+    "birth_place": "England"
+  },
+  {
+    "name": "Joe",
+    "age": "15",
+    "birth_place": "USA"
+  },
+  {
+    "name": "Jake",
+    "age": "13",
+    "birth_place": "UK"
+  },
+  {
+    "name": "Shiloh",
+    "age": "10",
+    "birth_place": "TN"
+  },
+  {
+    "name": "Billybob",
+    "age": "98",
+    "birth_place": "Jupiter"
+  }
+]
